@@ -6,15 +6,15 @@
 
 <p>
   <a href="mailto:mohammadiata81@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadiata81%40gmail.com-0F766E?style=flat-square&labelColor=1E293B" alt="Email mohammadiata81@gmail.com" /></a>
-  <a href="#ai-and-security-research"><img src="https://img.shields.io/badge/AI%20Research-4%20Public%20Frameworks-0F766E?style=flat-square&labelColor=1E293B" alt="AI Research: 4 Public Frameworks" /></a>
-  <a href="#web-development-and-seo"><img src="https://img.shields.io/badge/Web%20%26%20SEO-RFE%20Team-0F766E?style=flat-square&labelColor=1E293B" alt="Web and SEO: RFE Team" /></a>
+  <a href="https://doi.org/10.5281/zenodo.23089427"><img src="https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.23089427-0F766E?style=flat-square&labelColor=1E293B" alt="Zenodo DOI 10.5281/zenodo.23089427" /></a>
+  <a href="https://rfe.ir"><img src="https://img.shields.io/badge/RFE%20Team-rfe.ir-0F766E?style=flat-square&labelColor=1E293B" alt="RFE Team rfe.ir" /></a>
 </p>
 
-I work across two parallel tracks: Computer Engineering research in federated learning and Cloud-IoT security at Islamic Azad University, Tabriz, and full-stack web development and SEO with RFE Team. Whether building Byzantine-resilient intrusion detection frameworks or shipping fast, search-ready web platforms, I focus on clean architecture, measurable outcomes, and reproducible engineering.
+I work across two parallel tracks: Computer Engineering research in federated learning and Cloud-IoT security at Islamic Azad University, Tabriz, and full-stack web development and SEO with [RFE Team](https://rfe.ir). Whether building Byzantine-resilient intrusion detection frameworks or shipping fast, search-ready web platforms, I focus on clean architecture, measurable outcomes, and reproducible engineering.
 
 | AI and Security Research | Web Development and SEO |
 | :--- | :--- |
-| Researcher, Islamic Azad University, Tabriz | Web Developer and SEO Expert, RFE Team |
+| Researcher, Islamic Azad University, Tabriz | Web Developer and SEO Expert, [RFE Team](https://rfe.ir) |
 | Adversarial-resilient federated intrusion detection for Cloud-IoT | Full-stack web applications, CMS platforms, and technical SEO |
 | Byzantine defenses, digital twins, provenance RAG, and LLM priors | Frontend engineering, REST APIs, Core Web Vitals, and search growth |
 | Python, PyTorch, Flower, Hyperledger Fabric, Go, Qdrant, LaTeX | TypeScript, React, Laravel, PHP, PostgreSQL, Vite, Tailwind CSS |
@@ -32,12 +32,12 @@ Four public research codebases examining how federated intrusion detection syste
 
 ## Web Development and SEO
 
-Production web engineering and search optimization work on RFE Team alongside public full-stack and frontend repositories.
+Production web engineering and search optimization work on [RFE Team](https://rfe.ir) alongside public full-stack and frontend repositories.
 
 | Work / Project | Scope | Stack & Focus |
 | :--- | :--- | :--- |
-| **RFE Team Web Projects** | Full-stack web development, architecture, and ongoing delivery across active team and client web projects | Frontend, Backend, Web Systems |
-| **Technical & On-Page SEO (RFE Team)** | Site structure, crawlability, semantic markup, structured data, page speed, and search performance optimization | Technical SEO, Core Web Vitals, Schema |
+| **[RFE Team](https://rfe.ir) Web Projects** | Full-stack web development, architecture, and ongoing delivery across active team and client web projects | Frontend, Backend, Web Systems |
+| **Technical & On-Page SEO ([RFE Team](https://rfe.ir))** | Site structure, crawlability, semantic markup, structured data, page speed, and search performance optimization | Technical SEO, Core Web Vitals, Schema |
 | **[Beauty Land (`beautyland`)](https://github.com/iam-ata/beautyland)** | Full-stack e-commerce and CMS monorepo with strict API, SEO and CMS modules, inventory locking, and idempotent checkout | React 18, TypeScript, Laravel 12, PostgreSQL |
 | **[Edge Pomodoro Timer (`pomodoro-timer`)](https://github.com/iam-ata/pomodoro-timer)** | Minimalist dark-mode Pomodoro timer built with a custom Canvas progress ring | HTML5, CSS3, Vanilla JavaScript |
 
