@@ -6,7 +6,6 @@
 
 <p>
   <a href="mailto:mohammadiata81@gmail.com"><img src="https://img.shields.io/badge/Email-mohammadiata81%40gmail.com-0F766E?style=flat-square&labelColor=1E293B" alt="Email mohammadiata81@gmail.com" /></a>
-  <a href="https://doi.org/10.5281/zenodo.23089427"><img src="https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.23089427-0F766E?style=flat-square&labelColor=1E293B" alt="Zenodo DOI 10.5281/zenodo.23089427" /></a>
   <a href="https://rfe.ir"><img src="https://img.shields.io/badge/RFE%20Team-rfe.ir-0F766E?style=flat-square&labelColor=1E293B" alt="RFE Team rfe.ir" /></a>
 </p>
 
